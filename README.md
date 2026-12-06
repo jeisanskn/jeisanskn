@@ -43,9 +43,8 @@ Site permettant aux automobilistes de consulter les prix du carburant actualisé
 
 ---
 
-## 📫 Me contacter
+## Me contacter
 
 Je suis ouvert aux opportunités de stage : n'hésite pas à me contacter via GitHub ou par mail.
-
-📧 : jeisanfra@icloud.com
+mail :  jeisanfra@icloud.com
 Linkedin : www.linkedin.com/in/jeisan-sasikaran-5793b340b
